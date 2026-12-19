@@ -1,0 +1,16 @@
+$ python3 -B submission/check.py submission/sample.json
+{"orders": [1, 13], "radius": "1/16", "power": 15, "ratio": "1/6000000000", "terms": 1479}
+
+$ python3 -B submission/controls.py
+mutation checks passed
+first minimum 7/41070624768 attained; equality accepted
+wall trace through 13 radius 1/16 conjugation control rejected
+wall trace through 6 radius 1/4 conjugation control rejected
+
+$ python3 -B submission/invariants.py
+area and pulled-back curl through 13 at three points; wrong signs and degree-seven alteration detected
+
+$ python3 -B submission/angular.py
+moments through 12 observer 3/5 beta 3*I/2
+moments through 10 observer 3/8 + I/2 beta 2*I
+moments through 8 observer 1 beta 0
